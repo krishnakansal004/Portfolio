@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Krishna Kansal | Associate Product Manager, B2B SaaS and Applied AI</title>
+<meta name="description" content="Product Minded engineer based in Ghaziabad. Product case studies in hospital B2B SaaS and AI">
+<meta property="og:title" content="Krishna Kansal | Product Management and Engineering">
+<meta property="og:description" content="Building products by understanding the problem first.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='3' fill='%231d5c48'/%3E%3Ctext x='16' y='22' font-family='system-ui,sans-serif' font-size='16' text-anchor='middle' fill='white'%3EKK%3C/text%3E%3C/svg%3E">
+<!-- After deploying, set your domain and uncomment:
+<link rel="canonical" href="https://YOUR-DOMAIN/">
+<meta property="og:url" content="https://YOUR-DOMAIN/"> -->
+<style>
+/* tokens */
+:root{--bg:#f7f6f2;--ink:#202321;--soft:#666963;--accent:#285c49;--line:#dedcd4;--muted:#efede7;--err:#a32a1c;color-scheme:light}
+/* base */
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:1.0625rem/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow-wrap:break-word;counter-reset:s}
+.wrap{max-width:74rem;margin:auto;padding-inline:clamp(1.25rem,5vw,3rem)}
+a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px}
+a:hover{color:var(--accent)}
+.ext::after{content:" ↗"}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--bg)}
+/* type */
+h1,h2,h3,h4{line-height:1.15;font-weight:650;text-wrap:balance}
+h1{font-size:clamp(2.4rem,1.3rem + 4.6vw,4.75rem);line-height:1.02;letter-spacing:-.04em;margin:1.25rem 0 1.75rem}
+h3{font-size:clamp(1.75rem,1.2rem + 2.2vw,3rem);letter-spacing:-.03em}
+h4{font-size:1rem;margin-bottom:.4rem}
+p{max-width:40rem}
+.label,section>.wrap>h2{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:650}
+.meta{font-size:.9rem;color:var(--soft)}
+/* nav */
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 2rem;padding-block:1rem}
+nav a{text-decoration:none;display:inline-block;padding-block:.6rem}
+nav ul{display:flex;gap:2rem;list-style:none}
+nav [aria-current]{box-shadow:inset 0 -2px var(--accent)}
+header>nav{border-bottom:1px solid var(--line)}
+#menu{display:none;font:inherit;background:none;color:inherit;border:1px solid var(--line);min-height:44px;padding:0 1rem}
+/* hero */
+.hero{display:grid;grid-template-columns:7fr 5fr;gap:clamp(2rem,6vw,5rem);padding-block:clamp(2.5rem,7vw,5.5rem)}
+.lead{font-size:1.25rem;max-width:30rem}
+.actions{display:flex;flex-wrap:wrap;gap:1.5rem;align-items:center;margin-block:2rem}
+.actions a{padding-block:.6rem}
+.btn{background:var(--ink);color:var(--bg);border:0;text-decoration:none;font:inherit;padding:.7rem 1.25rem!important;min-height:46px;cursor:pointer}
+.btn:hover{background:var(--accent);color:#fff}
+aside{border-top:3px solid var(--ink);padding-top:.9rem;align-self:start}
+.journal{list-style:none;counter-reset:j;margin-top:.75rem}
+.journal li{counter-increment:j;display:grid;grid-template-columns:2rem 1fr;gap:.75rem;padding-block:1.1rem;border-top:1px solid var(--line)}
+.journal li::before{content:counter(j,decimal-leading-zero);color:var(--accent);font-size:.85rem}
+.journal dl{display:grid;grid-template-columns:3rem 1fr;gap:.4rem .75rem;font-size:.95rem}
+.journal dt{color:var(--soft);font-size:.8rem}
+.journal dt:nth-of-type(2),.journal dd:nth-of-type(2){color:var(--ink);font-weight:600}
+/* sections */
+section{border-top:1px solid var(--line);scroll-margin-top:1rem}
+section>.wrap{padding-block:clamp(3.5rem,8vw,6rem)}
+section>.wrap>h2{counter-increment:s;margin-bottom:2.5rem}
+section>.wrap>h2::before{content:counter(s,decimal-leading-zero) " / "}
+.about>.wrap{display:grid;grid-template-columns:3fr 8fr 3fr;gap:2rem}
+.prose>*+*{margin-top:1rem}
+.big{font-size:clamp(1.5rem,1.1rem + 1.5vw,2.2rem);line-height:1.3;letter-spacing:-.02em}
+.side{font-size:.9rem;border-top:1px solid var(--ink)}
+.side dt{color:var(--soft);margin-top:.75rem}
+.tint{background:var(--muted)}
+/* case studies */
+.title{display:grid;grid-template-columns:7fr 5fr;gap:1rem 3rem;align-items:end;margin-bottom:2rem}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;list-style:none;border-block:1px solid var(--line);padding-block:1.25rem;margin-bottom:1.5rem;font-size:.9rem;color:var(--soft)}
+.stats b{display:block;font-size:clamp(1.4rem,3vw,2.2rem);color:var(--ink);line-height:1.3}
+.finding{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 2rem;margin-bottom:2rem}
+.finding b{font-size:clamp(4rem,12vw,8rem);line-height:1;color:var(--accent);letter-spacing:-.05em}
+.finding p{flex:1 1 14rem;max-width:22rem;font-size:1.2rem}
+.bar{display:block;height:6px;margin-top:.75rem;background:linear-gradient(90deg,var(--accent) 33%,var(--line) 0)}
+details{margin-top:1.5rem;border-block:1px solid var(--ink)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;padding-block:1rem;font-weight:650}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--accent);font-size:1.4rem;line-height:1}
+[open]>summary::after{content:"−"}
+.case{list-style:none;counter-reset:c}
+.case>li{counter-increment:c;display:grid;grid-template-columns:3rem 14rem 1fr;gap:1rem;padding-block:1.5rem;border-top:1px solid var(--line)}
+.case>li::before{content:counter(c,decimal-leading-zero);color:var(--accent)}
+.case>li>:nth-child(n+2){grid-column:3}
+.case ul{padding-left:1.1rem}
+.key{font-size:1.3rem;font-weight:650;border-left:3px solid var(--accent);padding-left:1rem;margin-bottom:.5rem}
+/* projects */
+.shot{margin-top:2rem}
+.shot div{aspect-ratio:16/7;display:grid;place-items:center;background:var(--muted);border:1px dashed var(--soft);color:var(--soft)}
+.shot img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+figcaption{font-size:.85rem;color:var(--soft);margin-top:.5rem}
+.minor{display:grid;grid-template-columns:4fr 8fr;gap:1rem 3rem;margin-top:5rem;padding-top:2rem;border-top:1px solid var(--line)}
+.minor h3{font-size:1.4rem}
+.principles{list-style:none;counter-reset:p;display:grid;grid-template-columns:repeat(4,1fr);gap:2rem}
+.principles li{counter-increment:p;border-top:1px solid var(--ink);padding-top:1rem}
+.principles li::before{content:counter(p,decimal-leading-zero);display:block;color:var(--accent);margin-bottom:1.5rem}
+.rows>div{display:grid;grid-template-columns:4fr 8fr;gap:.25rem 3rem;padding-block:1.1rem;border-top:1px solid var(--line)}
+.rows dt{font-weight:650}
+.time dt{font-weight:400;color:var(--soft)}
+/* contact */
+.contact>.wrap{display:grid;grid-template-columns:5fr 6fr;gap:2rem 5rem}
+.contact>.wrap>h2{grid-column:1/-1;margin:0}
+.contact>.wrap>div>h2{font-size:clamp(2rem,1.3rem + 2.5vw,3.25rem);letter-spacing:-.03em;margin-bottom:1.25rem}
+.contact p+p{margin-top:1rem}
+.alt{list-style:none;margin-top:1.5rem;border-top:1px solid var(--line)}
+.alt a{display:block;padding-block:.75rem;border-bottom:1px solid var(--line);text-decoration:none}
+form{display:grid;gap:1.1rem;align-content:start}
+label{display:block;font-size:.9rem;font-weight:600;margin-bottom:.3rem}
+input,select,textarea{width:100%;font:inherit;font-size:1rem;color:var(--ink);background:#fff;border:1px solid #84877f;border-radius:2px;padding:.65rem .75rem;min-height:46px}
+textarea{resize:vertical}
+[aria-invalid=true]{border-color:var(--err)}
+.err{color:var(--err);font-size:.9rem}
+.hp{position:absolute;left:-9999px}
+button.btn{justify-self:start}
+button:disabled{opacity:.6;cursor:wait}
+#status:empty{display:none}
+#status{border-left:3px solid var(--accent);padding-left:1rem}
+#status.bad{border-color:var(--err)}
+/* responsive */
+@media(max-width:60rem){.hero,.title,.minor,.contact>.wrap,.about>.wrap{grid-template-columns:1fr}.stats,.principles{grid-template-columns:1fr 1fr}.case>li{grid-template-columns:2.5rem 1fr}.case>li>:nth-child(n+2){grid-column:2}}
+@media(max-width:40rem){.js #menu{display:block}.js #links{display:none;width:100%;flex-direction:column;gap:0}.js #links.on{display:flex}.js #links a{display:block;border-top:1px solid var(--line)}.principles,.rows>div{grid-template-columns:1fr}button.btn{justify-self:stretch}}
+/* motion */
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}a,.btn{transition:color .15s,background .15s}}
+</style>
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<a class="skip" href="#top">Skip to content</a>
+<header>
+<nav class="wrap" aria-label="Main">
+<a href="#top"><strong>Krishna Kansal</strong></a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+<ul id="links"><li><a href="#about">About</a></li><li><a href="#work">Work</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li></ul>
+</nav>
+</header>
+
+<main id="top">
+<div class="wrap hero">
+<div>
+<p class="label">Product management × engineering</p>
+<h1>Building products by understanding the problem first.</h1>
+<p class="lead">I’m Krishna Kansal, A product-minded engineer with a focus on B2B SaaS and applied AI.</p>
+<div class="actions"><a class="btn" href="#work">View my work</a><a href="#contact">Get in touch</a><a class="ext" href="https://linkedin.com/in/krishna-kansal-41b928254">LinkedIn</a></div>
+<p class="meta">Based in Ghaziabad, India<br><strong>Open to Associate Product Manager opportunities.</strong></p>
+</div>
+<aside aria-labelledby="journal"><h2 id="journal" class="label">From my product notes</h2><ol class="journal"><li><dl><dt>Found</dt><dd>Low-stock alerts didn’t say how much medicine was left.</dd><dt>Did</dt><dd>Added units left to the admin dashboard.</dd></dl></li><li><dl><dt>Found</dt><dd>Patient payments were failing and checkout was missing order details.</dd><dt>Did</dt><dd>Investigated the failures and fixed a cross-patient payment-order access gap.</dd></dl></li><li><dl><dt>Found</dt><dd>Only 33% of survey respondents rated their trust in AI trip planning 4 or 5.</dd><dt>Did</dt><dd>Made “Why this option?” a core feature of my capstone prototype.</dd></dl></li></ol></aside>
+</div>
+<section id="about" class="about" aria-labelledby="about-h"><div class="wrap"><h2 id="about-h">About</h2>
+<div class="prose"><p class="big">The question that pulls me most is what to build, and for whom.</p>
+<p>I studied Computer Science Engineering, and that question led me to product management and to IIT Roorkee’s Future Ready PM with Applied AI programme.</p>
+<p>At IITianCraft I led a six-person engineering team on hospital software. I talked to stakeholders, turned what they said into user stories, and decided with the team what had to be fixed first.</p>
+<p>Because I know the implementation side, I can discuss constraints with developers in their terms and keep the conversation tied to what the user needs.</p></div>
+<dl class="side"><dt>Focus</dt><dd>B2B SaaS, applied AI</dd><dt>Background</dt><dd>Computer Science Engineering</dd><dt>Based in</dt><dd>Ghaziabad, India</dd></dl>
+</div></section>
+<section id="work" class="full" aria-labelledby="work-h"><div class="wrap"><h2 id="work-h">Experience</h2>
+<header class="title"><h3>Hospital Management System</h3><p class="meta">Team Leader (Product and Engineering) Intern, IITianCraft<br>June–November 2026</p></header>
+<ul class="stats"><li><b>B2B SaaS</b>multi-tenant</li><li><b>14</b>user roles</li><li><b>6</b>team members</li><li><b>Lead</b>product and engineering</li></ul>
+<p>I owned requirements and priorities. Responsible for developing and analysing why each section or feature matters.</p>
+<details><summary>Read the case study</summary><ol class="case"><li><h4>Context</h4><p>A multi-tenant system meant to serve many hospitals from one product. It was developed towards production readiness but has not been deployed for real hospital use. The public landing page, with pricing, FAQs and hospital sign-up, did launch.</p></li><li><h4>User research and stakeholder understanding</h4><p>I discussed requirements with hospital stakeholders myself and gathered feedback from a family hospital.</p></li><li><h4>Requirements and scope</h4><p>I defined the scope for 14 user roles and wrote user stories with acceptance criteria.</p></li><li><h4>Prioritisation</h4><p class="key">P0: data safety, payments, patient-data access.</p><p>Fixes were then sequenced by financial and legal exposure.</p></li><li><h4>Product decisions</h4><ul><li>Show units left alongside low-stock alerts.</li><li>Propose Free and Elite pricing tiers with a phased rollout.</li><li>Consider downgrade safeguards so existing customer data stays protected.</li><li>Improve plan selection and the sign-up flow.</li></ul></li><li><h4>Technical and engineering collaboration</h4><p>I managed backlog priorities and task allocation, coordinated stakeholders and resolved disputed decisions. Investigating patient payment failures showed that checkout lacked order details. I also fixed a gap that allowed access to another patient’s payment order.</p></li><!-- Add when ready: <li><h4>Learnings</h4><p>Your lesson</p></li> --></ol></details>
+<figure class="shot"><div> <img src="/DB.png" to be added</div><figcaption>Hospital system: Screen with admin data.</figcaption></figure>
+</div></section>
+<section id="projects" class="full" aria-labelledby="projects-h"><div class="wrap"><h2 id="projects-h">Projects</h2>
+<article><header class="title"><h3>AI Trip Assistant for MakeMyTrip</h3><p class="meta">IIT Roorkee product management capstone, October 2026<br>Prototype with simulated prices, not a MakeMyTrip product</p></header>
+<div class="finding"><b>33%</b><p>rated their trust in AI trip planning at 4 or 5.<span class="bar" aria-hidden="true"></span></p></div>
+<ul class="stats"><li><b>10+</b>user interviews</li><li><b>25+</b>survey responses</li><li><b>13 → 7</b>features, RICE to MVP</li><li><b>16/19</b>assertion tests passed</li></ul>
+<details><summary>Read the case study</summary><ol class="case"><li><h4>Problem</h4><p>People planning a trip need to know why an AI suggests something before they can trust it.</p></li><li><h4>Insight to product</h4><p>Location, reviews and price stood out as decision factors, and transparency of explanations emerged as important. “Why this option?” became a core feature, and simulated prices are clearly labelled. I compared three AI travel assistants and ran a Nielsen heuristic review of MakeMyTrip’s Myra.</p></li><li><h4>Scope</h4><p>I scored 13 features with RICE, chose seven for the MVP, and wrote a PRD with user stories and Given/When/Then acceptance criteria.</p></li><li><h4>Evaluation</h4><p>Built with Lovable and the Gemini API. It passed 16 of 19 assertion tests (84%). The three failures are documented.</p></li><li><h4>Strategy</h4><p>North Star Metric: useful trip plans per week. Launch free, then test paid tiers. The case’s pilot data showed a 70% drop from viewing a plan to booking; this is case material, not real business performance.</p></li><li><h4>Next</h4><p>Work through the failed assertions and test again.</p></li></ol></details>
+<figure class="shot"><div> <img src="/MMT.png" to be added</div><figcaption>Trip Assistant</figcaption></figure></article>
+<article class="minor"><h3>AI Battle Arena</h3><div><p>A personal project that sends one prompt to two AI models. A third AI agent judges both answers, scores them and picks the better one. I built it to explore how AI output can be evaluated.</p><p class="meta">TypeScript, Node.js, Express.js, React</p></div></article>
+</div></section>
+<section id="thinking" class="full tint" aria-labelledby="thinking-h"><div class="wrap"><h2 id="thinking-h">How I think</h2>
+<ol class="principles"><li><h4>Start with the user</h4><p>A low-stock warning is more useful when it says how many units remain.</p></li><li><h4>Rank by consequence</h4><p>Data safety, payments and patient access came first on the hospital system.</p></li><li><h4>Know the build</h4><p>A payment complaint can be a missing detail, an access gap, or both. Reading the implementation helps.</p></li><li><h4>Test the assumption</h4><p>A prototype with written assertions shows what fails, not only what demos well.</p></li></ol>
+</div></section>
+<section id="skills" class="full" aria-labelledby="skills-h"><div class="wrap"><h2 id="skills-h">Skills</h2>
+<dl class="rows"><div><dt>Product</dt><dd>Product Strategy, Roadmapping, PRDs, User Stories.Personas, RICE, Product Lifecycle, Pricing, GTM startegy, Growth Metrics</dd></div><div><dt>Research and process</dt><dd>User interviews, Surveys, Competitive Analysis, Stakeholder Management, Jira, Agile, Backlog Management, QA and release coordination</dd></div><div><dt>Applied AI</dt><dd>Prompt engineering, Output Evaluation, Hallucination Testing, RAG, Embeddings, LangChain, Gemini API, Lovable, Cursor</dd></div><div><dt>Technical</dt><dd>TypeScript, React, Node.js, Express, MongoDB, PostgreSQL, Redis, REST APIs, JWT Authentication, Git</dd></div></dl>
+</div></section>
+<section id="education" class="full" aria-labelledby="education-h"><div class="wrap"><h2 id="education-h">Education</h2>
+<dl class="rows time"><div><dt>January–November 2026</dt><dd><strong>IIT Roorkee</strong><br>Future Ready PM with Applied AI (Season 2)</dd></div><div><dt>July 2022–July 2026</dt><dd><strong>Quantum University, Roorkee</strong><br>B.Tech, Computer Science Engineering. CGPA 7.96/10</dd></div></dl>
+</div></section>
+<section id="contact" class="contact"><div class="wrap">
+<h2>Contact</h2>
+<div>
+<h2>Have a product problem worth solving?</h2>
+<p>I’m always interested in conversations about product, technology and building useful experiences.</p>
+<p><strong>Have an opportunity in mind? I’d be happy to hear from you.</strong></p>
+<ul class="alt"><li><a href="mailto:krishnakansal2001@gmail.com">krishnakansal2001@gmail.com</a></li><li><a class="ext" href="https://linkedin.com/in/krishna-kansal-41b928254">LinkedIn profile</a></li><li><a class="ext" href="https://github.com/krishnakansal004">GitHub profile</a></li></ul>
+</div>
+<form id="form" action="https://formspree.io/f/mdezjkqo" method="POST">
+<p class="soft">All fields are required unless marked optional.</p>
+<div><label for="name">Full name</label><input id="name" aria-describedby="name-e" required name="name" autocomplete="name"><p class="err" id="name-e"></p></div>
+<div><label for="email">Work email</label><input id="email" aria-describedby="email-e" required name="email" type="email" autocomplete="email"><p class="err" id="email-e"></p></div>
+<div><label for="company">Company or organisation (optional)</label><input id="company" aria-describedby="company-e" name="company" autocomplete="organization"><p class="err" id="company-e"></p></div>
+<div><label for="reason">Reason for contact</label><select id="reason" aria-describedby="reason-e" required name="reason"><option value="">Choose a reason</option><option>Job Opportunity</option><option>Interview / Recruitment</option><option>Product Collaboration</option><option>Freelance / Consulting</option><option>General Discussion</option><option>Other</option></select><p class="err" id="reason-e"></p></div>
+<div><label for="message">Message</label><textarea id="message" aria-describedby="message-e" required name="message" rows="5"></textarea><p class="err" id="message-e"></p></div>
+<div class="hp" aria-hidden="true"><input name="_gotcha" tabindex="-1" autocomplete="off"></div>
+<button class="btn">Send message</button>
+<p id="status" role="status"></p>
+</form>
+</div></section>
+</main>
+<script>
+const m=document.getElementById('menu'),l=document.getElementById('links');
+const set=o=>{l.classList.toggle('on',o);m.setAttribute('aria-expanded',o);m.textContent=o?'Close':'Menu'};
+m.onclick=()=>set(!l.classList.contains('on'));
+l.onclick=e=>{if(e.target.closest('a'))set(false)};
+addEventListener('keydown',e=>{if(e.key==='Escape'&&l.classList.contains('on')){set(false);m.focus()}});
+
+const f=document.getElementById('form'),st=document.getElementById('status'),btn=f.querySelector('button');
+const fields=[...f.querySelectorAll('[aria-describedby]')];
+let busy=false,last=0;
+f.noValidate=true;
+const check=el=>{
+  const v=el.value.trim();
+  let t='';
+  if(el.required&&!v)t=el.id==='reason'?'Choose a reason.':'Fill in this field.';
+  else if(el.type==='email'&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v))t='Enter an email address like name@company.com.';
+  el.setAttribute('aria-invalid',!!t);
+  document.getElementById(el.id+'-e').textContent=t;
+  return !t;
+};
+fields.forEach(el=>el.addEventListener('input',()=>{if(el.getAttribute('aria-invalid')==='true')check(el)}));
+const say=(t,bad)=>{st.textContent=t;st.className=bad?'bad':''};
+const fail='Your message could not be sent. Please try again, or email krishnakansal2001@gmail.com.';
+f.onsubmit=async e=>{
+  e.preventDefault();
+  if(busy)return;
+  const bad=fields.filter(el=>!check(el));
+  if(bad.length){say('');bad[0].focus();return}
+  if(f.action.includes('YOUR_FORM_ID'))return say('This form is not set up yet. Please email krishnakansal2001@gmail.com.',true);
+  if(Date.now()-last<30000)return say('Please wait a few seconds before sending another message.',true);
+  busy=btn.disabled=true;btn.textContent='Sending…';say('');
+  const c=new AbortController(),timer=setTimeout(()=>c.abort(),15000);
+  try{
+    const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'},signal:c.signal});
+    if(!r.ok)throw 0;
+    last=Date.now();f.reset();
+    say('Thank you for reaching out. Your message has been received. I’ll get back to you as soon as possible.');
+  }catch{say(fail,true)}
+  clearTimeout(timer);busy=btn.disabled=false;btn.textContent='Send message';
+};
+const links=[...l.querySelectorAll('a')];
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;links.forEach(a=>a.hash==='#'+e.target.id?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))}),{rootMargin:'-40% 0px -55%'});
+document.querySelectorAll('section').forEach(x=>spy.observe(x));
+matchMedia('(min-width:40.01rem)').addEventListener('change',()=>set(false));
+</script>
+</body>
+</html>
